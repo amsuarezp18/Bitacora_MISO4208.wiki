@@ -73,6 +73,8 @@ Los contenedores de Docker son más pequeños y requieren menos recursos que una
 
 **Referencias.**<br>
 1.[¿Que es Docker? Y ¿Realmente lo necesito? ](https://www.youtube.com/watch?v=CD7wPcCBo8o&t=321s)
+2.[ 7 Cases When You Should Not Use Docker ](https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/)
+3.[Why Use Docker: Real-life Use Cases, Examples, and Takeaways ](https://blog.oursky.com/2019/07/03/docker-use-cases/)
 
 # Docker Compose
 ## Descripción
