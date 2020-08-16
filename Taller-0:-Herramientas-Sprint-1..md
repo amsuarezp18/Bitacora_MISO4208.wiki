@@ -1,4 +1,4 @@
-# NodeJS
+> > # NodeJS
 ## Descripción:
 Según la documentación oficial, Node.js:
 * Está ideado como un entorno de ejecución de JavaScript orientado a eventos asíncronos, está construido con el motor de JavaScript V8 de Chrome.
@@ -42,11 +42,17 @@ En general, adb se comunica con el dispositivo mediante USB, pero también puede
 El kit de desarrollo de software (SDK) de Android es un conjunto de herramientas que permite a los desarrolladores crear aplicaciones para el sistema operativo Android. Las herramientas de línea de comandos importantes para el desarrollo de aplicaciones de Android se agrupan en tres paquetes: las herramientas SDK, las herramientas de plataforma y el emulador de Android. A continuación se va a mencionar 3 herramientas
 ## Herramientas:
 ### 1. Android SDK Manager
+Es una herramienta de línea de comandos que permite ver, instalar, actualizar y desinstalar paquetes para el SDK de Android. Proporciona recursos, plataformas y otros componentes útiles necesarios para crear aplicaciones y administrar paquetes SDK.
 ### 2. Android Virtual Device Manager
-### 3. Dalvik Debug Monitor Server (ddms) 
+Es una configuración que define las características de un teléfono, tableta, Wear OS, Android TV o dispositivo con sistema operativo automotriz Android que desea simular en el emulador de Android. AVD Manager es una interfaz que puede iniciar desde Android Studio que le ayuda a crear y gestionar AVD
+### 3. Android Profiler 
+Android Profiler está disponible para Android Studio 3.0 y superior, reemplaza las herramientas de Android Monitor: Dalvik Debug Monitor Server (ddms). Las herramientas de Android Profiler brindan datos en tiempo real para ayudarlo a comprender cómo su aplicación usa los recursos de CPU, memoria, red y batería.
+
 **Referencias.**<br>
 1.[What is Android Studio and Android SDK tools?](http://androiddeveloper.galileo.edu/2017/03/29/android-studio-and-android-sdk-tools/)<br>
-2.[Documentación oficial Node.js](https://nodejs.org/es/)<br>
+2.[Documentación oficial AVD developer android](https://developer.android.com/studio/run/managing-avds.html)<br>
+3.[Documentación oficial Android SDK Manager developer android](https://developer.android.com/studio/command-line/sdkmanager)<br>
+4.[Documentación oficial Android profiler developer android](https://developer.android.com/studio/profile/android-profiler)
 
 # Docker
 ## Descripción:
