@@ -18,24 +18,23 @@ Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una so
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/node1.PNG)
 ***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/node2.PNG)
-## API rest que expone dos servicios y pantallazos de los servicios siendo accedidos desde el browser
-### Aplicación 
-* Package.json
+## API rest que expone dos servicios y pantallazos de los servicios siendo accedidos desde el browser 
+### Package.json <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/cuatronode.PNG)
 ***
-* Index.js
+### Index.js <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/unonode.PNG)
 ***
-* Archivo json que intenta simular datos de una base de datos. En este caso, información del clima en los últimos días <br>
+### Archivo json que intenta simular datos de una base de datos. En este caso, información del clima en los últimos días <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/tresnode.PNG)
 ***
-* Weather.js
+### API rest <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/seisnode.PNG)
-* Estructura final de la aplicación
+### Estructura final de la aplicación <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/estructura.PNG)
-### Primer servicio
+### Primer servicio (GET)
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/postman1.PNG)
-### Segundo servicio
+### Segundo servicio (POST)
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/postman2.PNG)
 
 # Google Lighthouse
