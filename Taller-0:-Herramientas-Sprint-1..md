@@ -21,8 +21,8 @@ Google Lighthouse es una herramienta que pone a prueba la facilidad de uso y el 
 ### ¿Para que sirve?
 Sirve para el análisis de aplicaciones web progresivas. El software analiza si la página web funciona según lo previsto. Más concretamente, Lighthouse comprueba si todos los elementos y contenidos dinámicos se representan correctamente, si la página registra un trabajador de servicio (service worker) y si está disponible la función offline. Un trabajador de servicio es un script que se ejecuta para que determinada información de la página web también esté disponible offline. Por norma general, para este propósito suele establecerse una interfaz proxy entre la página web y el usuario. <br>
 
-**Referencias.**
-[1].[¿Qué es Google Lighthouse?](https://www.ionos.es/digitalguide/online-marketing/marketing-para-motores-de-busqueda/google-lighthouse/)
+**Referencias.**<br>
+1.[¿Qué es Google Lighthouse?](https://www.ionos.es/digitalguide/online-marketing/marketing-para-motores-de-busqueda/google-lighthouse/)
 
 # ADB
 ## Descripción:
@@ -36,7 +36,7 @@ El comando adb permite realizar una variedad de acciones en el dispositivo, como
 En general, adb se comunica con el dispositivo mediante USB, pero también puedes usar adb mediante una red Wi-Fi. Una vez que el servidor establece conexiones con los dispositivos conectados, ADB se usa para acceder a esos dispositivos. Dado que el servidor administra las conexiones con los dispositivos y maneja comandos de diferentes clientes de ADB, puedes controlar cualquier dispositivo desde cualquier cliente (o desde una secuencia de comandos). <br>
 
 **Referencias.**<br>
-1. [Documentación oficial developer android](https://developer.android.com/studio/command-line/adb?hl=es-419)
+1.[Documentación oficial developer android](https://developer.android.com/studio/command-line/adb?hl=es-419)
 # SDK Tools
 ## Descripción:
 El kit de desarrollo de software (SDK) de Android es un conjunto de herramientas que permite a los desarrolladores crear aplicaciones para el sistema operativo Android. Las herramientas de línea de comandos importantes para el desarrollo de aplicaciones de Android se agrupan en tres paquetes: las herramientas SDK, las herramientas de plataforma y el emulador de Android. A continuación se va a mencionar 3 herramientas
