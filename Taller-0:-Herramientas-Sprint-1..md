@@ -14,6 +14,11 @@ Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una so
 1.[What exactly is Node.js? ](https://www.freecodecamp.org/news/what-exactly-is-node-js-ae36e97449f5/)<br>
 2.[Documentación oficial Node.js](https://nodejs.org/es/)<br>
 
+## Proceso de instalación
+
+## API rest que expone dos servicios y pantallazos de los servicios siendo accedidos desde el browser
+FOTOSSS
+
 # Google Lighthouse
 ## Descripción:
 ### ¿Qué es?
@@ -23,6 +28,11 @@ Sirve para el análisis de aplicaciones web progresivas. El software analiza si 
 
 **Referencias.**<br>
 1.[¿Qué es Google Lighthouse?](https://www.ionos.es/digitalguide/online-marketing/marketing-para-motores-de-busqueda/google-lighthouse/)
+
+## Proceso de instalación
+FOTOS 
+## Google Lighthouse en 5 páginas de interes y capturas de los resultados.
+FOTOS
 
 # ADB
 ## Descripción:
@@ -76,6 +86,9 @@ Los contenedores de Docker son más pequeños y requieren menos recursos que una
 2.[ 7 Cases When You Should Not Use Docker ](https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/)
 3.[Why Use Docker: Real-life Use Cases, Examples, and Takeaways ](https://blog.oursky.com/2019/07/03/docker-use-cases/)
 
+## Prueba de instalación y pantallazos del despliegue del contenedor creado bajo la imagen "Hello-World"
+FOTOS
+## Imagen de docker que posee instalado Node y pantallazos de la imagen desplegada en un contenedor junto con el link a docker hub.
 # Docker Compose
 ## Descripción
 ### ¿Qué es?
