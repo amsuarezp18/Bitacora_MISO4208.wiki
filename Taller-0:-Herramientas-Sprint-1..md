@@ -127,10 +127,10 @@ Los contenedores de Docker son más pequeños y requieren menos recursos que una
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-12-30.png)
 ***
 * Creación de los documentos de la aplicación y verificación del funcionamiento de la aplicación
-![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-39-31.png)
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-27-06.png)
 ***
 * Creación del Dockerfile
-![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-27-06.png)
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-39-31.png)
 ***
 * Creación de la image
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-44-16.png)
