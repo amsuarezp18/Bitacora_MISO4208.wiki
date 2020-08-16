@@ -58,3 +58,10 @@ Android Profiler está disponible para Android Studio 3.0 y superior, reemplaza 
 ## Descripción:
 # Docker Compose
 ## Descripción
+### ¿Qué es?
+Docker Compose es una herramienta que permite simplificar el uso de Docker a partir de archivos YAML. Lo anterior permite que sea mas sencillo crear contendores, conectarlos, habilitar puertos y volumenes.
+### ¿Para que sirve?
+Con Compose puedes crear diferentes contenedores y al mismo tiempo, en cada contenedor, diferentes servicios, unirlos a un volúmen común, iniciarlos y apagarlos. Es un componente fundamental para poder construir aplicaciones y microservicios. De esta manera, en lugar de utilizar Docker via comandos bash y scripts, Docker Compose te permite mediante archivos YAML instruir al Docker Engine a realizar tareas. En otras palabras, proporciona facilidad para dar una serie de instrucciones, y luego repetirlas en diferentes ambientes. <br>
+
+**Referencias.**<br>
+1.[Aprendiendo a utilizar Docker Compose](https://dockertips.com/utilizando-docker-compose)<br>
