@@ -110,9 +110,9 @@ Los contenedores de Docker son más pequeños y requieren menos recursos que una
 * Si desea obtener una configuración más rápida con coherencia, las configuraciones se vuelven simples. Puede simplemente poner sus configuraciones en código e implementarlo. También puede usar sus configuraciones repetidamente, ya que Docker admite una amplia variedad de entornos.<br>
 
 **Referencias.**<br>
-1.[¿Que es Docker? Y ¿Realmente lo necesito? ](https://www.youtube.com/watch?v=CD7wPcCBo8o&t=321s)
-2.[ 7 Cases When You Should Not Use Docker ](https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/)
-3.[Why Use Docker: Real-life Use Cases, Examples, and Takeaways ](https://blog.oursky.com/2019/07/03/docker-use-cases/)
+1.[¿Que es Docker? Y ¿Realmente lo necesito? ](https://www.youtube.com/watch?v=CD7wPcCBo8o&t=321s) <br>
+2.[ 7 Cases When You Should Not Use Docker ](https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/) <br>
+3.[Why Use Docker: Real-life Use Cases, Examples, and Takeaways ](https://blog.oursky.com/2019/07/03/docker-use-cases/) <br>
 
 ## Prueba de instalación y pantallazos del despliegue del contenedor creado bajo la imagen "Hello-World"
 FOTOS
