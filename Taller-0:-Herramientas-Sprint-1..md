@@ -15,7 +15,9 @@ Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una so
 2.[Documentación oficial Node.js](https://nodejs.org/es/)<br>
 
 ## Proceso de instalación
-
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/node1.PNG)
+***
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/node2.PNG)
 ## API rest que expone dos servicios y pantallazos de los servicios siendo accedidos desde el browser
 FOTOSSS
 
@@ -96,7 +98,7 @@ Docker es un sistema que simplifica el proceso de administración de aplicacione
 
 Esta definición anterior puede tener leves similitudes con la definición de virtualbox. A continuación, el diagrama nos da una comparación entre máquinas virtuales y docker 
 
-FOTOOOO
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/docker_virtual.PNG)
 
 Como se puede ver en la image tanto virtual box como docker necesitan una infraestructura: disco duro, procesador, memoria ram y ambos necesitan un sistema operativo anfitrión, ya sea Windows, Linux o mac y estar instalados en ese sistema operativo anfitrión. Pero al ver la imagen nos damos cuenta que VirtualBox para ejecutar una aplicación necesita correr el sistema operativo completo. Por ejemplo, si se desea correr aplicaciones de swift en VirtualBox se necesita correr todo macOs.
 
