@@ -67,6 +67,12 @@ Como se puede ver en la image tanto virtual box como docker necesitan una infrae
 La diferencia de VirtualBox o de alguna máquina virtual a un contenedor de docker es que docker no necesita correr todo un sistema operativo, solamente necesita las librerías, las cuales van a estar alojadas dentro de docker y los recursos se van a compartir con el sistema operativo anfitrión y esa aplicación se va a correr solamente con estos requerimientos. Cabe resaltar que Docker nos da mayor velocidad 
 ## ¿Cuándo es mejor utilizar cada una ?.
 * Si está comenzando desde cero en una nueva aplicación (o reescribiendo una aplicación existente desde cero), y está comprometido a escribirla en torno a una arquitectura basada en microservicios, entonces los contenedores son una obviedad. Al aprovechar Docker, las empresas pueden acelerar el desarrollo de aplicaciones y los esfuerzos de entrega, mientras crean código que se puede ejecutar en casi cualquier infraestructura sin modificaciones.
+* No utilice Docker si necesita aumentar la velocidad
+Los contenedores de Docker son más pequeños y requieren menos recursos que una máquina virtual con un servidor y una base de datos. Al mismo tiempo, Docker utilizará tantos recursos del sistema como lo permita el programador del kernel del host. No debe esperar que Docker acelere una aplicación de ninguna manera.
+* Si desea obtener una configuración más rápida con coherencia, las configuraciones se vuelven simples. Puede simplemente poner sus configuraciones en código e implementarlo. También puede usar sus configuraciones repetidamente, ya que Docker admite una amplia variedad de entornos.<br>
+
+**Referencias.**<br>
+1.[¿Que es Docker? Y ¿Realmente lo necesito? ](https://www.youtube.com/watch?v=CD7wPcCBo8o&t=321s)
 
 # Docker Compose
 ## Descripción
