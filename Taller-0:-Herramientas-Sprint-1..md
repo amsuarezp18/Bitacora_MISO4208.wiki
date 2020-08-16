@@ -33,22 +33,31 @@ Sirve para el análisis de aplicaciones web progresivas. El software analiza si 
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/2google.PNG)
 
 ## Google Lighthouse en 5 páginas de interes y capturas de los resultados.
-** Página 1: blushbar.com **
+### Página 1: blushbar.com
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/4google.PNG)
+***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/5google.PNG)
-** Página 2: benedyctina.com, creada con shopify**
+***
+### Página 2: benedyctina.com, creada con shopify
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/6google.PNG)
+***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/googlr7.PNG)
-** Página 3: youtube.com **
+***
+### Página 3: youtube.com 
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/8google.PNG)
+***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/google9.PNG)
-** Página 4: cuevana3.io **
+***
+### Página 4: cuevana3.io
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/googl10.PNG)
+***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/google11.PNG)
-** Página 5: mercadovital.com, creada con shopify**
+***
+### Página 5: mercadovital.com, creada con shopify
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/google12.PNG)
+***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/googl13.PNG)
-
+***
 # ADB
 ## Descripción:
 ### ¿Qué es? <br>
