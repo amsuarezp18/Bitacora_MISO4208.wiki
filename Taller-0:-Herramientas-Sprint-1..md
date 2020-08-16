@@ -31,6 +31,8 @@ Sirve para el análisis de aplicaciones web progresivas. El software analiza si 
 
 ## Proceso de instalación
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/2google.PNG)
+***
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/3google.png)
 
 ## Google Lighthouse en 5 páginas de interes y capturas de los resultados.
 ### Página 1: blushbar.com
