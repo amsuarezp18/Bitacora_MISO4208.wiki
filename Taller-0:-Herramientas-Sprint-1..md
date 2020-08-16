@@ -33,8 +33,8 @@ El comando adb permite realizar una variedad de acciones en el dispositivo, como
 * Un daemon (adbd), que ejecuta comandos en un dispositivo. El daemon se ejecuta como un proceso en segundo plano en cada dispositivo.
 * Un servidor, que administra la comunicación entre el cliente y el daemon. El servidor se ejecuta como un proceso en segundo plano en tu máquina de desarrollo. <br>
 En general, adb se comunica con el dispositivo mediante USB, pero también puedes usar adb mediante una red Wi-Fi. Una vez que el servidor establece conexiones con los dispositivos conectados, ADB se usa para acceder a esos dispositivos. Dado que el servidor administra las conexiones con los dispositivos y maneja comandos de diferentes clientes de ADB, puedes controlar cualquier dispositivo desde cualquier cliente (o desde una secuencia de comandos). <br>
-Referencias.
-1.
+**Referencias.**<br>
+1. [Documentación oficial developer android](https://developer.android.com/studio/command-line/adb?hl=es-419)
 # SDK Tools
 ## Descripción:
 El kit de desarrollo de software (SDK) de Android es un conjunto de herramientas que permite a los desarrolladores crear aplicaciones para el sistema operativo Android. Las herramientas de línea de comandos importantes para el desarrollo de aplicaciones de Android se agrupan en tres paquetes: las herramientas SDK, las herramientas de plataforma y el emulador de Android. A continuación se va a mencionar 3 herramientas
