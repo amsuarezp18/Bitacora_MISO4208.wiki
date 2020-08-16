@@ -20,8 +20,23 @@ Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una so
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/node2.PNG)
 ## API rest que expone dos servicios y pantallazos de los servicios siendo accedidos desde el browser
 ### Aplicación 
+* Package.json
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/cuatronode.PNG)
+***
+* Index.js
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/unonode.PNG)
+***
+* Sample.json
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/tresnode.PNG)
+***
+* Weather.js
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/seisnode.PNG)
+* Estructura final de la aplicación
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/estructura.PNG)
 ### Primer servicio
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/postman1.PNG)
 ### Segundo servicio
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/postman2.PNG)
 
 # Google Lighthouse
 ## Descripción:
