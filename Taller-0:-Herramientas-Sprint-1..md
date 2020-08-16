@@ -26,7 +26,7 @@ Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una so
 * Index.js
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/unonode.PNG)
 ***
-* Sample.json
+* Archivo json que intenta simular datos de una base de datos. En este caso, información del clima en los últimos días <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/tresnode.PNG)
 ***
 * Weather.js
