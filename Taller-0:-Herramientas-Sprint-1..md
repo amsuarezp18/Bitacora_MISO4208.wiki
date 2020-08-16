@@ -41,12 +41,14 @@ En general, adb se comunica con el dispositivo mediante USB, pero también puede
 ## Descripción:
 El kit de desarrollo de software (SDK) de Android es un conjunto de herramientas que permite a los desarrolladores crear aplicaciones para el sistema operativo Android. Las herramientas de línea de comandos importantes para el desarrollo de aplicaciones de Android se agrupan en tres paquetes: las herramientas SDK, las herramientas de plataforma y el emulador de Android. A continuación se va a mencionar 3 herramientas
 ## Herramientas:
-### 1.
-### 2. 
-### 3. 
+### 1. Android SDK Manager
+### 2. Android Virtual Device Manager
+### 3. Dalvik Debug Monitor Server (ddms) 
 **Referencias.**<br>
-1.[What exactly is Node.js? ](https://www.freecodecamp.org/news/what-exactly-is-node-js-ae36e97449f5/)<br>
+1.[What is Android Studio and Android SDK tools?](http://androiddeveloper.galileo.edu/2017/03/29/android-studio-and-android-sdk-tools/)<br>
 2.[Documentación oficial Node.js](https://nodejs.org/es/)<br>
 
 # Docker
 ## Descripción:
+# Docker Compose
+## Descripción
