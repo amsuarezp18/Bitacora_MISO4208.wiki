@@ -115,7 +115,11 @@ Los contenedores de Docker son más pequeños y requieren menos recursos que una
 3.[Why Use Docker: Real-life Use Cases, Examples, and Takeaways ](https://blog.oursky.com/2019/07/03/docker-use-cases/) <br>
 
 ## Prueba de instalación y pantallazos del despliegue del contenedor creado bajo la imagen "Hello-World"
-FOTOS
+
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2010-29-30.png)
+***
+![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2010-28-47.png)
+
 ## Imagen de docker que posee instalado Node y pantallazos de la imagen desplegada en un contenedor junto con el link a docker hub.
 # Docker Compose
 ## Descripción
