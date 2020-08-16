@@ -1,4 +1,4 @@
-> > # NodeJS
+# NodeJS
 ## Descripción:
 Según la documentación oficial, Node.js:
 * Está ideado como un entorno de ejecución de JavaScript orientado a eventos asíncronos, está construido con el motor de JavaScript V8 de Chrome.
