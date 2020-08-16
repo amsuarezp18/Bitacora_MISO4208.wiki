@@ -10,8 +10,8 @@ Para comenzar, Javasript se extendió a algo que solo se podía ejecutar en el n
 
 Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una solicitud de datos para un segundo usuario sin esperar la respuesta a la solicitud para el primer usuario. Puede iniciar ambas solicitudes en paralelo. Este modelo I/O sin bloqueo elimina la necesidad de subprocesos múltiples, ya que el servidor puede manejar múltiples solicitudes al mismo tiempo.<br>
 Referencias.<br>
-1.<br>[referencia q ](https://developer.android.com/studio)
-2.<br>
+1.<br>[What exactly is Node.js? ](https://www.freecodecamp.org/news/what-exactly-is-node-js-ae36e97449f5/)
+2.<br>[Documentación oficial Node.js](https://nodejs.org/es/)
 
 # Google Lighthouse
 ## Descripción:
