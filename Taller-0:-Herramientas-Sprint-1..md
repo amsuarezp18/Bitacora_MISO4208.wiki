@@ -8,14 +8,19 @@ Según la documentación oficial, Node.js:
 ¿Qué significan cada una de las líneas anteriores?. <br>
 Para comenzar, Javasript se extendió a algo que solo se podía ejecutar en el navegador a algo que podía ejecutar en su máquina como una aplicación independiente. En consecuencia, Javascript hoy en día tiene la capacidad de hacer cosas que otros lenguajes de scripting pueden hacer. En otras palabras, con JavaScript se puede hacer más que sitios web interactivos. El JavaScript del navegador como Node.js se ejecutan en el V8 JavaScript runtime engine. Este motor toma el código JavaScript y lo convierte en un código de máquina más rápido.
 
-Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una solicitud de datos para un segundo usuario sin esperar la respuesta a la solicitud para el primer usuario. Puede iniciar ambas solicitudes en paralelo. Este modelo I/O sin bloqueo elimina la necesidad de subprocesos múltiples, ya que el servidor puede manejar múltiples solicitudes al mismo tiempo.
-
-Referencias.
-1.
-2.
+Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una solicitud de datos para un segundo usuario sin esperar la respuesta a la solicitud para el primer usuario. Puede iniciar ambas solicitudes en paralelo. Este modelo I/O sin bloqueo elimina la necesidad de subprocesos múltiples, ya que el servidor puede manejar múltiples solicitudes al mismo tiempo.<br>
+Referencias.<br>
+1.<br>
+2.<br>
 
 # Google Lighthouse
 ## Descripción:
+### ¿Qué es?
+Google Lighthouse es una herramienta que pone a prueba la facilidad de uso y el rendimiento de las aplicaciones web progresivas. Al margen de las aplicaciones web, los usuarios también pueden usar la herramienta para examinar páginas web convencionales en cuanto a su rendimiento y potencial de optimización. A diferencia de muchas otras herramientas de análisis, la nueva creación de Google ofrece la posibilidad de adaptar y filtrar las condiciones de comprobación para obtener una evaluación de los auténticos parámetros de rendimiento de la web lo más cercana posible a la realidad.
+### ¿Para que sirve?
+Sirve para el análisis de aplicaciones web progresivas. El software analiza si la página web funciona según lo previsto. Más concretamente, Lighthouse comprueba si todos los elementos y contenidos dinámicos se representan correctamente, si la página registra un trabajador de servicio (service worker) y si está disponible la función offline. Un trabajador de servicio es un script que se ejecuta para que determinada información de la página web también esté disponible offline. Por norma general, para este propósito suele establecerse una interfaz proxy entre la página web y el usuario. <br>
+Referencias.<br>
+1. https://www.ionos.es/digitalguide/online-marketing/marketing-para-motores-de-busqueda/google-lighthouse/
 # ADB
 ## Descripción:
 ### ¿Qué es? <br>
