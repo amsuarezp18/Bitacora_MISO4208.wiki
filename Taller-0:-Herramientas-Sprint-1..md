@@ -137,23 +137,23 @@ Los contenedores de Docker son más pequeños y requieren menos recursos que una
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2010-28-47.png)
 
 ## Imagen de docker que posee instalado Node y pantallazos de la imagen desplegada en un contenedor junto con el link a docker hub.
-* Instalación de las dependencias de la aplicación
+* Instalación de las dependencias de la aplicación <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-10-33.png)
 ***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-12-30.png)
 ***
-* Creación de los documentos de la aplicación y verificación del funcionamiento de la aplicación
+* Creación de los documentos de la aplicación y verificación del funcionamiento de la aplicación <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-27-06.png)
 ***
-* Creación del Dockerfile
+* Creación del Dockerfile <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-39-31.png)
 ***
-* Creación de la image
+* Creación de la image <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-44-16.png)
 ***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-44-54.png)
 ***
-* Creación del contenedor
+* Creación del contenedor <br>
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/Screenshot%20from%202020-08-16%2012-47-55.png)
 ***
 * Verificación de que el contenedor está corriendo, se visita la aplicación desde el servidor sin un puerto.
