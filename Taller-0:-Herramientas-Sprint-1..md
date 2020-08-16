@@ -55,7 +55,19 @@ Android Profiler está disponible para Android Studio 3.0 y superior, reemplaza 
 4.[Documentación oficial Android profiler developer android](https://developer.android.com/studio/profile/android-profiler)
 
 # Docker
-## Descripción:
+## Describa las principales diferencias entre un contenedor y una máquina virtual.
+Docker es un sistema que simplifica el proceso de administración de aplicaciones en contenedores. En otras palabras, es un programa que nos permite ejecutar un proceso totalmente aislado y además hace que en ese proceso se definan todas las dependencias que requiere para ser ejecutado.
+
+Esta definición anterior puede tener leves similitudes con la definición de virtualbox. A continuación, el diagrama nos da una comparación entre máquinas virtuales y docker 
+
+FOTOOOO
+
+Como se puede ver en la image tanto virtual box como docker necesitan una infraestructura: disco duro, procesador, memoria ram y ambos necesitan un sistema operativo anfitrión, ya sea Windows, Linux o mac y estar instalados en ese sistema operativo anfitrión. Pero al ver la imagen nos damos cuenta que VirtualBox para ejecutar una aplicación necesita correr el sistema operativo completo. Por ejemplo, si se desea correr aplicaciones de swift en VirtualBox se necesita correr todo macOs.
+
+La diferencia de VirtualBox o de alguna máquina virtual a un contenedor de docker es que docker no necesita correr todo un sistema operativo, solamente necesita las librerías, las cuales van a estar alojadas dentro de docker y los recursos se van a compartir con el sistema operativo anfitrión y esa aplicación se va a correr solamente con estos requerimientos. Cabe resaltar que Docker nos da mayor velocidad 
+## ¿Cuándo es mejor utilizar cada una ?.
+* Si está comenzando desde cero en una nueva aplicación (o reescribiendo una aplicación existente desde cero), y está comprometido a escribirla en torno a una arquitectura basada en microservicios, entonces los contenedores son una obviedad. Al aprovechar Docker, las empresas pueden acelerar el desarrollo de aplicaciones y los esfuerzos de entrega, mientras crean código que se puede ejecutar en casi cualquier infraestructura sin modificaciones.
+
 # Docker Compose
 ## Descripción
 ### ¿Qué es?
