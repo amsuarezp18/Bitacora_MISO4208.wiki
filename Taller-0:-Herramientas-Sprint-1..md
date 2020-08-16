@@ -30,8 +30,8 @@ Sirve para el análisis de aplicaciones web progresivas. El software analiza si 
 1.[¿Qué es Google Lighthouse?](https://www.ionos.es/digitalguide/online-marketing/marketing-para-motores-de-busqueda/google-lighthouse/)
 
 ## Proceso de instalación
-![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/2google.PNG)
-![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/3google.png)
+1. ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/2google.PNG)
+
 ## Google Lighthouse en 5 páginas de interes y capturas de los resultados.
 FOTOS
 
