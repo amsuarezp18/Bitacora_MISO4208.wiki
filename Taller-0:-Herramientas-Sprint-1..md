@@ -19,7 +19,9 @@ Por otro lado, al hacer uso de un modelo I/O sin bloqueo se puede iniciar una so
 ***
 ![](https://github.com/amsuarezp18/Bitacora_MISO4208/blob/master/img_bitacora/node2.PNG)
 ## API rest que expone dos servicios y pantallazos de los servicios siendo accedidos desde el browser
-FOTOSSS
+### Aplicación 
+### Primer servicio
+### Segundo servicio
 
 # Google Lighthouse
 ## Descripción:
