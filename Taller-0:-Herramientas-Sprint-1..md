@@ -21,6 +21,7 @@ Google Lighthouse es una herramienta que pone a prueba la facilidad de uso y el 
 Sirve para el análisis de aplicaciones web progresivas. El software analiza si la página web funciona según lo previsto. Más concretamente, Lighthouse comprueba si todos los elementos y contenidos dinámicos se representan correctamente, si la página registra un trabajador de servicio (service worker) y si está disponible la función offline. Un trabajador de servicio es un script que se ejecuta para que determinada información de la página web también esté disponible offline. Por norma general, para este propósito suele establecerse una interfaz proxy entre la página web y el usuario. <br>
 Referencias.<br>
 1. https://www.ionos.es/digitalguide/online-marketing/marketing-para-motores-de-busqueda/google-lighthouse/
+[https://www.ionos.es/digitalguide/online-marketing/marketing-para-motores-de-busqueda/google-lighthouse/](WikiPage)
 # ADB
 ## Descripción:
 ### ¿Qué es? <br>
